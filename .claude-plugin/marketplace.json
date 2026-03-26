@@ -1,0 +1,14 @@
+{
+  "name": "no-mistakes-marketplace",
+  "description": "No Mistakes team marketplace",
+  "owner": {
+    "name": "No mistakes team"
+  },
+  "plugins": [
+    {
+      "name": "test-skills-plugin",
+      "description": "A plugin to test skills",
+      "source": "./plugins/test-skills-plugin"
+    }
+  ]
+}
